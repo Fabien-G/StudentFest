@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Lemon';
+    src: url('../assets/fonts/Lemon-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body{
+    background-color: #000223;
+}
