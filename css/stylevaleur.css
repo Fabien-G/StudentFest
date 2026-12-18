@@ -4,64 +4,92 @@
 
 body {
     margin: 0;
-    padding: 24px 16px 60px;
-    background-color: #01031a;
+    padding: 20px 24px 60px;
+    background-color: #000014;
     color: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-#titre,
-#boutton {
-    display: inline-block;
-    vertical-align: middle;
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#titre {
+    order: 2;
+    margin-left: 28px;
 }
 
 #boutton {
-    margin-right: 40px;
+    order: 1;
+}
+
+#titre,
+#boutton {
+    align-self: flex-start;
+}
+
+body > #boutton {
+    display: inline-flex;
+    align-items: center;
+    gap: 28px;
+    width: 100%;
+    max-width: 780px;
+    margin-top: 0;
+}
+
+#boutton {
+    order: 1;
+    width: auto;
+    max-width: none;
+    margin: 0;
+}
+
+#titre {
+    order: 2;
+    margin: 0 0 0 24px;
 }
 
 #boutton button {
-    background-color: #6b00e6;
+    background-color: #5b00e6;
     color: #ffffff;
-    border: 1px solid #8c3bff;
+    border: 1px solid #7d2cff;
     border-radius: 10px;
-    padding: 8px 18px;
-    max-width: 170px;
+    padding: 8px 16px;
+    max-width: 165px;
     font-size: 0.85rem;
     font-weight: 700;
     font-style: italic;
+    line-height: 1.25;
     cursor: pointer;
 }
 
 #boutton button:hover {
-    background-color: #821aff;
+    background-color: #7314ff;
 }
 
 #titre h2 {
     margin: 0;
     font-family: "Impact", "Arial Black", sans-serif;
-    font-size: 2.2rem;
+    font-size: 2.3rem;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: #ffffff;
 }
 
 body > div:not(#titre):not(#boutton) {
-    max-width: 760px;
-    margin: 26px auto 0;
+    width: 100%;
+    max-width: 780px;
+    margin-top: 22px;
 }
 
 #def p,
 #ecoresponsabiliter h2,
-#ecoresponsabiliter li,
 #bienetre h2,
-#bienetre li,
 #implication h2,
-#implication li,
 #communication h2,
-#communication li,
 #engagement h2,
-#engagement li,
 #paragraphegenerale p,
 #accessibilité p,
 #accueil p,
@@ -86,27 +114,31 @@ body > div:not(#titre):not(#boutton) {
 #implication h2,
 #communication h2,
 #engagement h2 {
-    display: inline-block;
     font-size: 1rem;
-    margin-bottom: 8px;
 }
 
 ol {
-    list-style-type: disc;
-    margin: 6px 0 18px 28px;
-    padding: 0;
+    list-style: none;
+    margin: 8px 0 0 0;
+    padding: 0 0 0 28px;
 }
 
 li {
+    display: list-item;
+    list-style-type: disc;
+    list-style-position: outside;
+    width: fit-content;
+    max-width: 100%;
+    background-color: #0066ff;
+    color: #ffffff;
+    font-weight: 700;
+    font-style: italic;
+    text-decoration: underline;
+    line-height: 1.55;
+    padding: 1px 6px;
     margin-bottom: 6px;
 }
 
-#paragraphegenerale,
-#accessibilité,
-#accueil,
-#acces,
-#priseencompte,
-#accesibilite1,
-#accueil1 {
-    margin-top: 14px;
+li::marker {
+    color: #ffffff;
 }
