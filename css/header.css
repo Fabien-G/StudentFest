@@ -5,7 +5,13 @@
     font-style: normal;
 }
 
-.main-container{
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+
+.main-container-header{
     display: flex;
     border-bottom: 2px #DBDBDB solid;
     background-color: #2A004C;
@@ -16,13 +22,13 @@
     justify-content: space-around;
 }
 
-.button-container{
+.button-container-header{
     display: flex;
     justify-content: space-between;
     width: 40%;
 }
 
-.button{
+.button-header{
     color: white;
     font-size: 36px;
     font-family: 'Lemon';
@@ -38,7 +44,7 @@
     transition: 0.1;
 }
 
-.button:hover{
+.button-header:hover{
     background-color: #735190;
     transform: scale(1.05);
 }
