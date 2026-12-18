@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    margin: 0;
+    padding: 16px 24px 60px;
+    background-color: #000014;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#titre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    margin: 0 auto 24px;
+    padding: 0 180px;
+}
+
+#boutton {
+    position: absolute;
+    top: 16px;
+    left: 24px;
+}
+
+#boutton button {
+    background-color: #5b00e6;
+    color: #ffffff;
+    border: 1px solid #7d2cff;
+    border-radius: 10px;
+    padding: 8px 16px;
+    max-width: 165px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+#boutton button:hover {
+    background-color: #7314ff;
+}
+
+#titre h2 {
+    margin: 0;
+    font-family: "Impact", "Arial Black", sans-serif;
+    font-size: 2.3rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    line-height: 1;
+}
+
+body > div:not(#titre):not(#boutton) {
+    clear: both;
+    width: 100%;
+    max-width: 780px;
+    margin: 22px auto 0;
+}
+
+#def p,
+#ecoresponsabiliter h2,
+#bienetre h2,
+#implication h2,
+#communication h2,
+#engagement h2,
+#paragraphegenerale p,
+#accessibilité p,
+#accueil p,
+#acces p,
+#priseencompte p,
+#accesibilite1 p,
+#accueil1 p,
+li {
+    background-color: transparent;
+    color: #ffffff;
+    font-weight: 700;
+    font-style: italic;
+    text-decoration: none;
+    line-height: 1.55;
+    padding: 0;
+}
+
+#ecoresponsabiliter h2,
+#bienetre h2,
+#implication h2,
+#communication h2,
+#engagement h2 {
+    font-size: 1rem;
+    margin: 0 0 8px;
+}
+
+ol {
+    list-style-type: disc;
+    margin: 6px 0 18px 28px;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+li::marker {
+    color: #ffffff;
+}
