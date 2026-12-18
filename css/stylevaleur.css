@@ -16,6 +16,7 @@ body {
 }
 
 #titre {
+    text-align: center;
     padding-top: 4px;
     margin-bottom: 28px;
 }
@@ -72,7 +73,7 @@ li {
     color: #ffffff;
     font-weight: 700;
     font-style: italic;
-    text-decoration: underline;
+    text-decoration: none;
     line-height: 1.55;
     padding: 0;
 }
