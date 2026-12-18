@@ -1,0 +1,46 @@
+@font-face {
+    font-family: 'Lemon';
+    src: url('../assets/fonts/Lemon-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Oi';
+    src: url('../assets/fonts/Oi-Regular.ttf') format('truetype');
+    font-weight: lighter;
+    font-style: normal;
+}
+
+body{
+    background-color: #000223;
+}
+
+h1{
+    color: white;
+    font-family: 'Oi';
+}
+
+.main-container {
+    font-family: 'Lemon';
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.scene-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    width: 80%;
+}
+
+.scene-card {
+    background-color: #8C00FF;
+    border: 1px green solid;
+    height: 100px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
