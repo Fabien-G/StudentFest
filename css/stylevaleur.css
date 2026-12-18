@@ -10,45 +10,14 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+#boutton {
+    float: left;
+    margin-right: 28px;
 }
 
 #titre {
-    order: 2;
-    margin-left: 28px;
-}
-
-#boutton {
-    order: 1;
-}
-
-#titre,
-#boutton {
-    align-self: flex-start;
-}
-
-body > #boutton {
-    display: inline-flex;
-    align-items: center;
-    gap: 28px;
-    width: 100%;
-    max-width: 780px;
-    margin-top: 0;
-}
-
-#boutton {
-    order: 1;
-    width: auto;
-    max-width: none;
-    margin: 0;
-}
-
-#titre {
-    order: 2;
-    margin: 0 0 0 24px;
+    padding-top: 4px;
+    margin-bottom: 28px;
 }
 
 #boutton button {
@@ -79,9 +48,10 @@ body > #boutton {
 }
 
 body > div:not(#titre):not(#boutton) {
+    clear: both;
     width: 100%;
     max-width: 780px;
-    margin-top: 22px;
+    margin: 22px auto 0;
 }
 
 #def p,
@@ -96,17 +66,15 @@ body > div:not(#titre):not(#boutton) {
 #acces p,
 #priseencompte p,
 #accesibilite1 p,
-#accueil1 p {
-    display: inline;
-    background-color: #0066ff;
+#accueil1 p,
+li {
+    background-color: transparent;
     color: #ffffff;
     font-weight: 700;
     font-style: italic;
     text-decoration: underline;
     line-height: 1.55;
-    padding: 1px 4px;
-    box-decoration-break: clone;
-    -webkit-box-decoration-break: clone;
+    padding: 0;
 }
 
 #ecoresponsabiliter h2,
@@ -115,27 +83,16 @@ body > div:not(#titre):not(#boutton) {
 #communication h2,
 #engagement h2 {
     font-size: 1rem;
+    margin: 0 0 8px;
 }
 
 ol {
-    list-style: none;
-    margin: 8px 0 0 0;
-    padding: 0 0 0 28px;
+    list-style-type: disc;
+    margin: 6px 0 18px 28px;
+    padding: 0;
 }
 
 li {
-    display: list-item;
-    list-style-type: disc;
-    list-style-position: outside;
-    width: fit-content;
-    max-width: 100%;
-    background-color: #0066ff;
-    color: #ffffff;
-    font-weight: 700;
-    font-style: italic;
-    text-decoration: underline;
-    line-height: 1.55;
-    padding: 1px 6px;
     margin-bottom: 6px;
 }
 
