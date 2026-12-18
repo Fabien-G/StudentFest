@@ -5,6 +5,12 @@
     font-style: normal;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+
 .main-container-header{
     display: flex;
     border-bottom: 2px #DBDBDB solid;
